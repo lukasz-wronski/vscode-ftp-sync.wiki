@@ -1,6 +1,6 @@
 ## Sample configurations
 
-#### Authenticate via private SSH key, upload file to target on Save
+#### Authenticate via public SSH key, upload file to target on Save
  	
 ~~~~
 {
