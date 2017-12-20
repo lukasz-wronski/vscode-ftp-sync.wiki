@@ -1,7 +1,9 @@
 Sample configurations
 
 ## Authenticate via private SSH key, upload file to target on Save
-> {
+ 	
+
+~~~~{
 >     "remotePath": "/opt/somedir",
 >     "host": "175.123.98.5",
 >     "username": "joe",
@@ -23,5 +25,7 @@ Sample configurations
 >         "uploadOnSave": false,
 >         "extensionsToInclude": [],
 >         "path": ""
->     }
+>     } 	
+
+~~~~
 > }
