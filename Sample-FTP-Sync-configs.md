@@ -14,7 +14,7 @@
      "uploadOnSave": true,
      "passive": false,
      "debug": false,
-     "privateKeyPath": **"/home/joe/.ssh/id_rsa",**
+     "privateKeyPath": "/home/joe/.ssh/id_rsa",
      "passphrase": null,
      "ignore": [
          "\\.vscode",
