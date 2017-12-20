@@ -5,7 +5,7 @@
 ~~~~
 {
      "remotePath": "/opt/somedir",
-     "host": "175.123.98.5",
+     "host": "<IP address of target server>",
      "username": "joe",
      "password": "",
      "port": 22,
@@ -14,7 +14,7 @@
      "uploadOnSave": true,
      "passive": false,
      "debug": false,
-     "privateKeyPath": "/home/joe/.ssh/id_rsa",
+     "privateKeyPath": **"/home/joe/.ssh/id_rsa",**
      "passphrase": null,
      "ignore": [
          "\\.vscode",
